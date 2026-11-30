@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://sightpress.org/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/accessibility/</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://sightpress.org/blog/section/comparisons-and-myths/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/blog/section/behind-the-build/</loc>
@@ -49,8 +49,12 @@
     <lastmod>2026-11-24</lastmod>
   </url>
   <url>
+    <loc>https://sightpress.org/blog/tag/accessibility-testing/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://sightpress.org/blog/tag/accessible-content/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/blog/tag/accounts-and-membership/</loc>
@@ -62,15 +66,15 @@
   </url>
   <url>
     <loc>https://sightpress.org/blog/tag/ai/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/blog/tag/alt-text/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/blog/tag/assistive-technology/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/blog/tag/atag/</loc>
@@ -106,7 +110,7 @@
   </url>
   <url>
     <loc>https://sightpress.org/blog/tag/low-vision/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/blog/tag/mission/</loc>
@@ -146,7 +150,7 @@
   </url>
   <url>
     <loc>https://sightpress.org/blog/tag/screen-readers/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/blog/tag/sign-in-and-security/</loc>
@@ -163,6 +167,10 @@
   <url>
     <loc>https://sightpress.org/blog/tag/verification-codes/</loc>
     <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://sightpress.org/blog/why-accessibility-overlays-dont-work/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/blog/sightpress-0-5-0-modules-roles-text-messages/</loc>

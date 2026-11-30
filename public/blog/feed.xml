@@ -5,13 +5,78 @@
   <subtitle>Release notes, the story behind SightPress, and what we learn about accessible publishing.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://sightpress.org/blog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sightpress.org/blog/"/>
-  <updated>2026-11-27T00:00:00Z</updated>
+  <updated>2026-11-29T00:00:00Z</updated>
   <author>
     <name>Pedro Ferreira</name>
     <uri>https://sightpress.org/about/#creator</uri>
   </author>
   <icon>https://sightpress.org/brand/favicons/icon-192.png</icon>
   <rights>© SightPress</rights>
+  <entry>
+    <id>https://sightpress.org/blog/why-accessibility-overlays-dont-work/</id>
+    <title>What accessibility overlays are, and why they don&#039;t work</title>
+    <link rel="alternate" type="text/html" href="https://sightpress.org/blog/why-accessibility-overlays-dont-work/"/>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>What accessibility overlays are, their pros and cons, one example from a real website, and how SightPress deals with them.</summary>
+    <category term="comparisons-and-myths" label="Comparisons and myths"/>
+    <category term="screen-readers" label="Screen readers"/>
+    <category term="low-vision" label="Low vision"/>
+    <category term="assistive-technology" label="Assistive technology"/>
+    <category term="accessible-content" label="Accessible content"/>
+    <category term="alt-text" label="Alt text"/>
+    <category term="accessibility-testing" label="Accessibility testing"/>
+    <category term="ai" label="AI"/>
+    <content type="html">&lt;p&gt;You may have seen a small button in the corner of a website, often a figure in a circle, that opens a panel of accessibility settings. It usually belongs to an accessibility overlay. This article explains what overlays are, what they&#039;re good and bad at, and how SightPress deals with them.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;what-an-accessibility-overlay-is&quot;&gt;What an accessibility overlay is&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/why-accessibility-overlays-dont-work/#what-an-accessibility-overlay-is&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: What an accessibility overlay is&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;An accessibility overlay is a script that changes a web page in the visitor&#039;s browser to try to make it more accessible. The website&#039;s owner usually adds it with one line of code from another company, such as accessiBe, UserWay or AudioEye.&lt;/p&gt;
+&lt;p&gt;Most overlays do one or both of these things:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Offer settings:&lt;/strong&gt; bigger text, different colours, highlighted links, or modes for keyboard and screen reader users.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Attempt repairs:&lt;/strong&gt; guess missing alt text, add labels to buttons and form fields, or change how the keyboard works.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The website underneath stays as it was. The overlay makes its changes again each time a page loads.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;pros&quot;&gt;Pros&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/why-accessibility-overlays-dont-work/#pros&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Pros&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;They&#039;re quick to add.&lt;/strong&gt; Nobody has to change the website&#039;s code or content.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;They cost little to start with.&lt;/strong&gt; A yearly subscription can be cheaper than an audit and repairs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;They can fix some simple problems.&lt;/strong&gt; A script can enlarge text, change colours or make some controls reachable from the keyboard.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Some people find them useful.&lt;/strong&gt; In &lt;a href=&quot;https://create.uw.edu/accessibility-overlays-can-make-websites-less-accessible&quot;&gt;a 2024 study of blind and low-vision web users&lt;/a&gt;, 7 people said overlays were somewhat effective and 3 said very effective.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;cons&quot;&gt;Cons&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/why-accessibility-overlays-dont-work/#cons&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Cons&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;They have to guess.&lt;/strong&gt; A script can tell that something is a button, but not always what the button is for. It can describe a photo, but it doesn&#039;t know why you chose it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;They can add barriers.&lt;/strong&gt; Their changes can clash with a visitor&#039;s screen reader, keyboard or browser settings.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;They repeat what visitors already have.&lt;/strong&gt; People who need speech or larger text usually have it set up on their own device, for every website. An overlay&#039;s settings are one more thing to learn, and they may be different on the next site.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;They leave the problems in place.&lt;/strong&gt; If the script is blocked, fails or is removed, every barrier is still there, and each new page can add more.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Many people don&#039;t find them useful.&lt;/strong&gt; In the same study, 16 people said overlays were not at all effective and 8 said not very. The University of Washington&#039;s report says 42 percent of survey respondents stopped using websites that had them.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;They don&#039;t guarantee compliance.&lt;/strong&gt; The &lt;a href=&quot;https://digital-strategy.ec.europa.eu/en/policies/web-accessibility&quot;&gt;European Commission&lt;/a&gt; says overlays that don&#039;t ensure the website itself meets the standard &amp;quot;are not an appropriate solution&amp;quot;. In the US, the Federal Trade Commission &lt;a href=&quot;https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million&quot;&gt;ordered accessiBe to pay $1 million&lt;/a&gt; over its claims that its tool could make any website compliant.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The pros are mostly about convenience for the website&#039;s owner. The cons fall mostly on the people the overlay is meant to help.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;an-example-the-theatre-filters-that-disappeared&quot;&gt;An example: the theatre filters that disappeared&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/why-accessibility-overlays-dont-work/#an-example-the-theatre-filters-that-disappeared&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: An example: the theatre filters that disappeared&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;The Bushnell, a performing arts centre, had the accessiBe overlay on its website. Its concert page had a list of filters with checkboxes, so that visitors could narrow down the events.&lt;/p&gt;
+&lt;p&gt;The accessibility specialist Adrian Roselli &lt;a href=&quot;https://adrianroselli.com/2020/06/accessibe-will-get-you-sued.html&quot;&gt;recorded what happened&lt;/a&gt; when he turned on the overlay&#039;s &amp;quot;Keyboard navigation&amp;quot; setting, crediting Manuel Matuzović with finding the bug:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;The checkboxes disappeared, leaving blank spaces.&lt;/li&gt;
+&lt;li&gt;Some text turned orange on white, with a contrast of 2 to 1. The minimum for normal text is 4.5 to 1.&lt;/li&gt;
+&lt;li&gt;Turning the setting off reloaded the page and lost every choice already made.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The setting meant for keyboard users made the page harder for them to use. Fixing the page itself would have needed no setting at all: an ordinary checkbox already works with a keyboard and a screen reader.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-html&quot;&gt;&amp;lt;label&amp;gt;&amp;lt;input type=&amp;quot;checkbox&amp;quot; name=&amp;quot;type&amp;quot; value=&amp;quot;jazz&amp;quot;&amp;gt; Jazz&amp;lt;/label&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;how-sightpress-deals-with-overlays&quot;&gt;How SightPress deals with overlays&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/why-accessibility-overlays-dont-work/#how-sightpress-deals-with-overlays&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: How SightPress deals with overlays&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;I&#039;m a blind web developer, and I don&#039;t need each website to bring its own imitation of my screen reader. I need a checkbox to be a checkbox. That&#039;s the thinking behind &lt;a href=&quot;https://sightpress.org&quot;&gt;SightPress&lt;/a&gt;, a CMS for everyone, designed with blind and low-vision creators and audiences in mind.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;It doesn&#039;t include an overlay.&lt;/strong&gt; Accessibility is built into the pages and the admin, so there&#039;s nothing to switch on.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It doesn&#039;t load overlays from other companies.&lt;/strong&gt; SightPress pages tell the browser to refuse scripts from other websites, so pasting in an overlay&#039;s usual line of code won&#039;t work. A developer can still change the code of their own installation.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It checks content before it&#039;s published.&lt;/strong&gt; A missing image description, for example, stops the page from being published until someone writes one or marks the image as decorative.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It checks every theme&#039;s colours.&lt;/strong&gt; A colour that would be too hard to read is refused, and the message says which colours clash.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It lets people decide.&lt;/strong&gt; If a site turns on the AI assistant, it can suggest alt text, but a page showing that suggestion can&#039;t be published until a person has checked it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It&#039;s tested as it&#039;s built.&lt;/strong&gt; Automated accessibility and keyboard tests run on every change, because the place to find a barrier is in the code.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;SightPress can&#039;t promise that every website made with it will be perfectly accessible. No tool can. What it can do is help people find and fix problems at the source, so that visitors can use the website with the tools they already have.&lt;/p&gt;
+&lt;p&gt;Follow the development of &lt;a href=&quot;https://github.com/sightpress&quot;&gt;SightPress on GitHub&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://sightpress.org/blog/sightpress-0-5-0-modules-roles-text-messages/</id>
     <title>SightPress 0.5.0: modules, your own roles and text messages</title>

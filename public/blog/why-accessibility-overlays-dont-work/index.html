@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en-GB" dir="ltr" data-color-scheme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What accessibility overlays are, and why they don&#039;t work | SightPress</title>
+  <meta name="description" content="What accessibility overlays are, their pros and cons, one example from a real website, and how SightPress deals with them.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="Pedro Ferreira">
+  <link rel="canonical" href="https://sightpress.org/blog/why-accessibility-overlays-dont-work/">
+  <meta name="theme-color" content="#101430">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SightPress">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="What accessibility overlays are, and why they don&#039;t work">
+  <meta property="og:description" content="What accessibility overlays are, their pros and cons, one example from a real website, and how SightPress deals with them.">
+  <meta property="og:url" content="https://sightpress.org/blog/why-accessibility-overlays-dont-work/">
+  <meta property="og:image" content="https://sightpress.org/assets/articles/why-accessibility-overlays-dont-work.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The colonnaded front of the Palais Bourbon in Paris, seen across the Seine. The columns and pediment are a picture printed on a sheet hung over scaffolding, with the words Assemblée nationale across it. Two signs on the sheet say, in French, that the National Assembly is renovating its colonnade and pediment, the heritage of the French people, and that during the works, the session continues. Both show a QR code; one also gives the address www.assemblee-nationale.fr.">
+  <meta property="article:published_time" content="2026-11-29">
+  <meta property="article:modified_time" content="2026-11-29">
+  <meta property="article:author" content="https://sightpress.org/about/#creator">
+  <meta property="article:section" content="Comparisons and myths">
+  <meta property="article:tag" content="Screen readers">
+  <meta property="article:tag" content="Low vision">
+  <meta property="article:tag" content="Assistive technology">
+  <meta property="article:tag" content="Accessible content">
+  <meta property="article:tag" content="Alt text">
+  <meta property="article:tag" content="Accessibility testing">
+  <meta property="article:tag" content="AI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What accessibility overlays are, and why they don&#039;t work">
+  <meta name="twitter:description" content="What accessibility overlays are, their pros and cons, one example from a real website, and how SightPress deals with them.">
+  <meta name="twitter:image" content="https://sightpress.org/assets/articles/why-accessibility-overlays-dont-work.jpg">
+  <meta name="twitter:image:alt" content="The colonnaded front of the Palais Bourbon in Paris, seen across the Seine. The columns and pediment are a picture printed on a sheet hung over scaffolding, with the words Assemblée nationale across it. Two signs on the sheet say, in French, that the National Assembly is renovating its colonnade and pediment, the heritage of the French people, and that during the works, the session continues. Both show a QR code; one also gives the address www.assemblee-nationale.fr.">
+  <link rel="preload" href="/brand/fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/brand/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/brand/fonts/fonts.css">
+  <link rel="stylesheet" href="/brand/tokens/tokens.css">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/theme.js"></script>
+  <link rel="icon" href="/brand/favicons/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/brand/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/brand/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="/brand/favicons/site.webmanifest">
+  <link rel="alternate" type="application/atom+xml" href="/blog/feed.xml" title="SightPress blog">
+  <link rel="alternate" type="text/markdown" href="/blog/why-accessibility-overlays-dont-work/index.md" title="This article in Markdown">
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://sightpress.org/#organization",
+            "name": "SightPress",
+            "url": "https://sightpress.org/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://sightpress.org/brand/favicons/icon-512.png",
+                "width": 512,
+                "height": 512
+            },
+            "email": "team@sightpress.org",
+            "slogan": "Beyond sight.",
+            "sameAs": [
+                "https://github.com/sightpress"
+            ],
+            "founder": {
+                "@id": "https://sightpress.org/#pedro-ferreira"
+            }
+        },
+        {
+            "@type": "Person",
+            "@id": "https://sightpress.org/#pedro-ferreira",
+            "name": "Pedro Ferreira",
+            "jobTitle": "Founder and lead developer of SightPress",
+            "image": "https://sightpress.org/assets/pedro.jpg",
+            "worksFor": {
+                "@id": "https://sightpress.org/#organization"
+            },
+            "url": "https://sightpress.org/about/#creator",
+            "birthPlace": {
+                "@type": "Place",
+                "name": "Lisbon, Portugal"
+            },
+            "knowsAbout": [
+                "PHP",
+                "Web development",
+                "Open source",
+                "Web accessibility",
+                "Screen readers"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://sightpress.org/#website",
+            "name": "SightPress",
+            "url": "https://sightpress.org/",
+            "description": "An accessible, open-source CMS for everyone, designed with blind and low-vision creators and audiences in mind.",
+            "publisher": {
+                "@id": "https://sightpress.org/#organization"
+            },
+            "inLanguage": "en-GB"
+        },
+        {
+            "@type": "BlogPosting",
+            "@id": "https://sightpress.org/blog/why-accessibility-overlays-dont-work/#article",
+            "mainEntityOfPage": "https://sightpress.org/blog/why-accessibility-overlays-dont-work/",
+            "url": "https://sightpress.org/blog/why-accessibility-overlays-dont-work/",
+            "headline": "What accessibility overlays are, and why they don't work",
+            "description": "What accessibility overlays are, their pros and cons, one example from a real website, and how SightPress deals with them.",
+            "datePublished": "2026-11-29",
+            "dateModified": "2026-11-29",
+            "author": {
+                "@id": "https://sightpress.org/#pedro-ferreira"
+            },
+            "publisher": {
+                "@id": "https://sightpress.org/#organization"
+            },
+            "isPartOf": {
+                "@id": "https://sightpress.org/blog/#webpage"
+            },
+            "inLanguage": "en-GB",
+            "articleSection": "Comparisons and myths",
+            "keywords": [
+                "Screen readers",
+                "Low vision",
+                "Assistive technology",
+                "Accessible content",
+                "Alt text",
+                "Accessibility testing",
+                "AI"
+            ],
+            "wordCount": 932,
+            "image": {
+                "@type": "ImageObject",
+                "url": "https://sightpress.org/assets/articles/why-accessibility-overlays-dont-work.jpg",
+                "width": 1200,
+                "height": 630
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://sightpress.org/blog/why-accessibility-overlays-dont-work/#breadcrumbs",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://sightpress.org/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "https://sightpress.org/blog/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Comparisons and myths",
+                    "item": "https://sightpress.org/blog/section/comparisons-and-myths/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "What accessibility overlays are, and why they don't work",
+                    "item": "https://sightpress.org/blog/why-accessibility-overlays-dont-work/"
+                }
+            ]
+        }
+    ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="/">
+        <img class="logo-light" src="/brand/logo/sightpress-logo.svg" width="168" height="35" alt="SightPress home">
+        <img class="logo-dark" src="/brand/logo/sightpress-logo-dark.svg" width="168" height="35" alt="SightPress home">
+      </a>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" id="theme-toggle" hidden data-label-light="Switch to light theme" data-label-dark="Switch to dark theme">Switch to light theme</button>
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/features/">Features</a></li>
+            <li><a href="/blog/" aria-current="true">Blog</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="prelaunch">
+      <p class="wrap"><svg class="icon" aria-hidden="true" focusable="false"><use href="/brand/icons/sprite.svg#sp-icon-info"/></svg><span><strong>SightPress is in early development.</strong> Test releases are available for developers; it is not ready for live sites yet. <a href="/features/#try">How to try a test release</a></span></p>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article" aria-labelledby="article-title">
+      <header class="article-header">
+        <div class="wrap">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="/">Home</a></li>
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/blog/section/comparisons-and-myths/">Comparisons and myths</a></li>
+            </ol>
+          </nav>
+          <h1 id="article-title">What accessibility overlays are, and why they don&#039;t work</h1>
+          <p class="article-byline">By <a href="/about/#creator">Pedro Ferreira</a></p>
+          <dl class="article-facts">
+            <div><dt>Published</dt><dd><time datetime="2026-11-29">29 November 2026</time></dd></div>
+            <div><dt>Reading time</dt><dd>4 minutes</dd></div>
+            <div><dt>Section</dt><dd><a href="/blog/section/comparisons-and-myths/">Comparisons and myths</a></dd></div>
+          </dl>
+          <h2 class="visually-hidden" id="tags-title">Topics</h2>
+          <ul class="tag-list">
+            <li><a href="/blog/tag/screen-readers/">Screen readers</a></li>
+            <li><a href="/blog/tag/low-vision/">Low vision</a></li>
+            <li><a href="/blog/tag/assistive-technology/">Assistive technology</a></li>
+            <li><a href="/blog/tag/accessible-content/">Accessible content</a></li>
+            <li><a href="/blog/tag/alt-text/">Alt text</a></li>
+            <li><a href="/blog/tag/accessibility-testing/">Accessibility testing</a></li>
+            <li><a href="/blog/tag/ai/">AI</a></li>
+          </ul>
+        </div>
+      </header>
+
+      <div class="wrap">
+        <div class="prose">
+          <figure class="article-image">
+            <img src="/assets/articles/why-accessibility-overlays-dont-work.jpg" alt="The colonnaded front of the Palais Bourbon in Paris, seen across the Seine. The columns and pediment are a picture printed on a sheet hung over scaffolding, with the words Assemblée nationale across it. Two signs on the sheet say, in French, that the National Assembly is renovating its colonnade and pediment, the heritage of the French people, and that during the works, the session continues. Both show a QR code; one also gives the address www.assemblee-nationale.fr." width="1200" height="630" fetchpriority="high">
+            <figcaption>
+              <span class="article-image-caption">A picture of a facade, hung over the real one during repairs to the Palais Bourbon in Paris. An overlay also covers what is underneath, but without the repairs.</span>
+              <span class="article-image-credit">Photo by <a href="https://commons.wikimedia.org/wiki/User:Ibex73">Ibex73</a> on <a href="https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_seat_of_the_French_National_Assembly_(2).jpg">Wikimedia Commons</a>, cropped, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span>
+            </figcaption>
+          </figure>
+<p>You may have seen a small button in the corner of a website, often a figure in a circle, that opens a panel of accessibility settings. It usually belongs to an accessibility overlay. This article explains what overlays are, what they're good and bad at, and how SightPress deals with them.</p>
+<div class="heading-wrap"><h2 id="what-an-accessibility-overlay-is">What an accessibility overlay is</h2><a class="heading-anchor" href="#what-an-accessibility-overlay-is"><span aria-hidden="true">#</span><span class="visually-hidden">Link to this section: What an accessibility overlay is</span></a></div>
+<p>An accessibility overlay is a script that changes a web page in the visitor's browser to try to make it more accessible. The website's owner usually adds it with one line of code from another company, such as accessiBe, UserWay or AudioEye.</p>
+<p>Most overlays do one or both of these things:</p>
+<ul>
+<li><strong>Offer settings:</strong> bigger text, different colours, highlighted links, or modes for keyboard and screen reader users.</li>
+<li><strong>Attempt repairs:</strong> guess missing alt text, add labels to buttons and form fields, or change how the keyboard works.</li>
+</ul>
+<p>The website underneath stays as it was. The overlay makes its changes again each time a page loads.</p>
+<div class="heading-wrap"><h2 id="pros">Pros</h2><a class="heading-anchor" href="#pros"><span aria-hidden="true">#</span><span class="visually-hidden">Link to this section: Pros</span></a></div>
+<ul>
+<li><strong>They're quick to add.</strong> Nobody has to change the website's code or content.</li>
+<li><strong>They cost little to start with.</strong> A yearly subscription can be cheaper than an audit and repairs.</li>
+<li><strong>They can fix some simple problems.</strong> A script can enlarge text, change colours or make some controls reachable from the keyboard.</li>
+<li><strong>Some people find them useful.</strong> In <a href="https://create.uw.edu/accessibility-overlays-can-make-websites-less-accessible">a 2024 study of blind and low-vision web users</a>, 7 people said overlays were somewhat effective and 3 said very effective.</li>
+</ul>
+<div class="heading-wrap"><h2 id="cons">Cons</h2><a class="heading-anchor" href="#cons"><span aria-hidden="true">#</span><span class="visually-hidden">Link to this section: Cons</span></a></div>
+<ul>
+<li><strong>They have to guess.</strong> A script can tell that something is a button, but not always what the button is for. It can describe a photo, but it doesn't know why you chose it.</li>
+<li><strong>They can add barriers.</strong> Their changes can clash with a visitor's screen reader, keyboard or browser settings.</li>
+<li><strong>They repeat what visitors already have.</strong> People who need speech or larger text usually have it set up on their own device, for every website. An overlay's settings are one more thing to learn, and they may be different on the next site.</li>
+<li><strong>They leave the problems in place.</strong> If the script is blocked, fails or is removed, every barrier is still there, and each new page can add more.</li>
+<li><strong>Many people don't find them useful.</strong> In the same study, 16 people said overlays were not at all effective and 8 said not very. The University of Washington's report says 42 percent of survey respondents stopped using websites that had them.</li>
+<li><strong>They don't guarantee compliance.</strong> The <a href="https://digital-strategy.ec.europa.eu/en/policies/web-accessibility">European Commission</a> says overlays that don't ensure the website itself meets the standard &quot;are not an appropriate solution&quot;. In the US, the Federal Trade Commission <a href="https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million">ordered accessiBe to pay $1 million</a> over its claims that its tool could make any website compliant.</li>
+</ul>
+<p>The pros are mostly about convenience for the website's owner. The cons fall mostly on the people the overlay is meant to help.</p>
+<div class="heading-wrap"><h2 id="an-example-the-theatre-filters-that-disappeared">An example: the theatre filters that disappeared</h2><a class="heading-anchor" href="#an-example-the-theatre-filters-that-disappeared"><span aria-hidden="true">#</span><span class="visually-hidden">Link to this section: An example: the theatre filters that disappeared</span></a></div>
+<p>The Bushnell, a performing arts centre, had the accessiBe overlay on its website. Its concert page had a list of filters with checkboxes, so that visitors could narrow down the events.</p>
+<p>The accessibility specialist Adrian Roselli <a href="https://adrianroselli.com/2020/06/accessibe-will-get-you-sued.html">recorded what happened</a> when he turned on the overlay's &quot;Keyboard navigation&quot; setting, crediting Manuel Matuzović with finding the bug:</p>
+<ol>
+<li>The checkboxes disappeared, leaving blank spaces.</li>
+<li>Some text turned orange on white, with a contrast of 2 to 1. The minimum for normal text is 4.5 to 1.</li>
+<li>Turning the setting off reloaded the page and lost every choice already made.</li>
+</ol>
+<p>The setting meant for keyboard users made the page harder for them to use. Fixing the page itself would have needed no setting at all: an ordinary checkbox already works with a keyboard and a screen reader.</p>
+<pre><code class="language-html">&lt;label&gt;&lt;input type=&quot;checkbox&quot; name=&quot;type&quot; value=&quot;jazz&quot;&gt; Jazz&lt;/label&gt;
+</code></pre>
+<div class="heading-wrap"><h2 id="how-sightpress-deals-with-overlays">How SightPress deals with overlays</h2><a class="heading-anchor" href="#how-sightpress-deals-with-overlays"><span aria-hidden="true">#</span><span class="visually-hidden">Link to this section: How SightPress deals with overlays</span></a></div>
+<p>I'm a blind web developer, and I don't need each website to bring its own imitation of my screen reader. I need a checkbox to be a checkbox. That's the thinking behind <a href="https://sightpress.org">SightPress</a>, a CMS for everyone, designed with blind and low-vision creators and audiences in mind.</p>
+<ul>
+<li><strong>It doesn't include an overlay.</strong> Accessibility is built into the pages and the admin, so there's nothing to switch on.</li>
+<li><strong>It doesn't load overlays from other companies.</strong> SightPress pages tell the browser to refuse scripts from other websites, so pasting in an overlay's usual line of code won't work. A developer can still change the code of their own installation.</li>
+<li><strong>It checks content before it's published.</strong> A missing image description, for example, stops the page from being published until someone writes one or marks the image as decorative.</li>
+<li><strong>It checks every theme's colours.</strong> A colour that would be too hard to read is refused, and the message says which colours clash.</li>
+<li><strong>It lets people decide.</strong> If a site turns on the AI assistant, it can suggest alt text, but a page showing that suggestion can't be published until a person has checked it.</li>
+<li><strong>It's tested as it's built.</strong> Automated accessibility and keyboard tests run on every change, because the place to find a barrier is in the code.</li>
+</ul>
+<p>SightPress can't promise that every website made with it will be perfectly accessible. No tool can. What it can do is help people find and fix problems at the source, so that visitors can use the website with the tools they already have.</p>
+<p>Follow the development of <a href="https://github.com/sightpress">SightPress on GitHub</a>.</p>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section-alt" aria-labelledby="share-title">
+      <div class="wrap">
+        <h2 id="share-title">Share this article</h2>
+        <ul class="share-list">
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsightpress.org%2Fblog%2Fwhy-accessibility-overlays-dont-work%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-facebook"/></svg><span>Share on Facebook</span></a></li>
+  <li><a href="https://x.com/intent/post?text=What%20accessibility%20overlays%20are%2C%20and%20why%20they%20don%27t%20work&amp;url=https%3A%2F%2Fsightpress.org%2Fblog%2Fwhy-accessibility-overlays-dont-work%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-x"/></svg><span>Share on X</span></a></li>
+  <li><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsightpress.org%2Fblog%2Fwhy-accessibility-overlays-dont-work%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-linkedin"/></svg><span>Share on LinkedIn</span></a></li>
+  <li><a href="https://bsky.app/intent/compose?text=What%20accessibility%20overlays%20are%2C%20and%20why%20they%20don%27t%20work%20https%3A%2F%2Fsightpress.org%2Fblog%2Fwhy-accessibility-overlays-dont-work%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-bluesky"/></svg><span>Share on Bluesky</span></a></li>
+  <li><a href="https://www.threads.com/intent/post?text=What%20accessibility%20overlays%20are%2C%20and%20why%20they%20don%27t%20work%20https%3A%2F%2Fsightpress.org%2Fblog%2Fwhy-accessibility-overlays-dont-work%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-threads"/></svg><span>Share on Threads</span></a></li>
+  <li><a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsightpress.org%2Fblog%2Fwhy-accessibility-overlays-dont-work%2F&amp;title=What%20accessibility%20overlays%20are%2C%20and%20why%20they%20don%27t%20work" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-reddit"/></svg><span>Share on Reddit</span></a></li>
+  <li><a href="https://wa.me/?text=What%20accessibility%20overlays%20are%2C%20and%20why%20they%20don%27t%20work%20https%3A%2F%2Fsightpress.org%2Fblog%2Fwhy-accessibility-overlays-dont-work%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-whatsapp"/></svg><span>Share on WhatsApp</span></a></li>
+  <li><a href="https://t.me/share/url?url=https%3A%2F%2Fsightpress.org%2Fblog%2Fwhy-accessibility-overlays-dont-work%2F&amp;text=What%20accessibility%20overlays%20are%2C%20and%20why%20they%20don%27t%20work" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-telegram"/></svg><span>Share on Telegram</span></a></li>
+  <li><a href="mailto:?subject=What%20accessibility%20overlays%20are%2C%20and%20why%20they%20don%27t%20work&amp;body=What%20accessibility%20overlays%20are%2C%20and%20why%20they%20don%27t%20work%0A%0Ahttps%3A%2F%2Fsightpress.org%2Fblog%2Fwhy-accessibility-overlays-dont-work%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/brand/icons/sprite.svg#sp-icon-mail"/></svg><span>Share by email</span></a></li>
+</ul>
+<p>Each link opens that network’s own sharing page with a short message ready for you to edit. This page loads nothing from these networks until you choose one. Anywhere else, share our address: <strong class="share-address">https://sightpress.org/blog/why-accessibility-overlays-dont-work/</strong>.</p>
+        <p>This article is also available <a href="/blog/why-accessibility-overlays-dont-work/index.md">as Markdown</a>.</p>
+      </div>
+    </section>
+
+    <nav class="section pager" aria-label="More articles">
+      <div class="wrap split">
+        <p><span class="pager-label">Previous article</span> <a href="/blog/sightpress-0-5-0-modules-roles-text-messages/">SightPress 0.5.0: modules, your own roles and text messages</a></p>
+      </div>
+    </nav>
+
+    <section class="section section-alt" aria-labelledby="related-title">
+      <div class="wrap">
+        <h2 id="related-title">Related articles</h2>
+        <ul class="article-list">
+          <li class="article-item">
+  <h3 class="article-item-title"><a href="/blog/accessibility-rules-for-blind-and-low-vision-users/">The accessibility rules that matter to blind and low-vision people, and why they matter to everyone</a></h3>
+  <p class="article-meta"><time datetime="2026-11-27">27 November 2026</time> · <a href="/blog/section/accessible-content/">Accessible content</a> · 10 min read</p>
+  <p>A plain-English guide to the web accessibility rules that matter most to blind and low-vision people, and why they make the web better for everyone.</p>
+</li>
+
+          <li class="article-item">
+  <h3 class="article-item-title"><a href="/blog/ai-is-what-we-make-of-it/">AI is what we make of it</a></h3>
+  <p class="article-meta"><time datetime="2026-11-24">24 November 2026</time> · <a href="/blog/section/ai-and-accessibility/">AI and accessibility</a> · 10 min read</p>
+  <p>AI isn&#039;t a monster or a miracle, it&#039;s a tool. A blind developer on what AI does well, what it does badly, and how we should use it.</p>
+</li>
+
+          <li class="article-item">
+  <h3 class="article-item-title"><a href="/blog/sightpress-0-3-0-analytics-ai-assistant/">SightPress 0.3.0: private analytics and an AI assistant that only suggests</a></h3>
+  <p class="article-meta"><time datetime="2026-11-19">19 November 2026</time> · <a href="/blog/section/releases/">Releases</a> · 2 min read</p>
+  <p>SightPress 0.3.0 adds private analytics you can understand without seeing a chart, and an optional AI assistant that only suggests.</p>
+</li>
+
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="contact-box">
+          <h2 id="cta-title">Follow SightPress</h2>
+          <p>SightPress is in early development. Hear when it’s ready for live websites, or see what works today.</p>
+          <div class="actions">
+            <a class="button" href="mailto:team@sightpress.org?subject=Keep%20me%20updated%20about%20SightPress"><svg class="icon" aria-hidden="true" focusable="false"><use href="/brand/icons/sprite.svg#sp-icon-mail"/></svg> Email us to stay informed</a>
+            <a class="button button-secondary" href="/features/">See the features</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-motto"><strong>SightPress</strong>. Beyond sight<span class="dot">.</span></p>
+        <p>A powerful CMS for everyone, designed with blind and low-vision creators and audiences in mind. Open source under GPL-3.0-or-later.</p>
+        <p>Latest test release: <a href="https://github.com/sightpress/core/releases/tag/0.5.0">0.5.0, 27 November 2026</a>.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/features/">Features</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/blog/feed.xml">Blog feed (Atom)</a></li>
+          <li><a href="/faq/">Frequently asked questions</a></li>
+          <li><a href="https://docs.sightpress.org/">Documentation</a></li>
+          <li><a href="https://github.com/sightpress">SightPress on GitHub</a></li>
+          <li><a href="https://github.com/sightpress/.github/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/accessibility/">Accessibility statement</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-heading">About this site</h2>
+        <p>We aim to meet WCAG 2.2 AA. This site works without JavaScript, and it has no cookies, trackers or third-party scripts. If something is hard to use, please <a href="mailto:team@sightpress.org?subject=Website%20accessibility%20feedback">tell us about it by email</a>.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
