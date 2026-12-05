@@ -5,13 +5,66 @@
   <subtitle>Release notes, the story behind SightPress, and what we learn about accessible publishing.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://sightpress.org/blog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sightpress.org/blog/"/>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-12-05T00:00:00Z</updated>
   <author>
     <name>Pedro Ferreira</name>
     <uri>https://sightpress.org/about/#creator</uri>
   </author>
   <icon>https://sightpress.org/brand/favicons/icon-192.png</icon>
   <rights>© SightPress</rights>
+  <entry>
+    <id>https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/</id>
+    <title>SightPress 0.6.0: privacy, new blocks and six languages</title>
+    <link rel="alternate" type="text/html" href="https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/"/>
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>SightPress 0.6.0 adds privacy tools, a Privacy Policy written from your settings, thirteen new blocks and French, German and Italian.</summary>
+    <category term="releases" label="Releases"/>
+    <category term="release-notes" label="Release notes"/>
+    <category term="project-progress" label="Project progress"/>
+    <category term="accounts-and-membership" label="Accounts and membership"/>
+    <category term="block-editor" label="Block editor"/>
+    <category term="accessible-content" label="Accessible content"/>
+    <category term="multilingual" label="Multilingual"/>
+    <category term="admin-panel" label="Admin panel"/>
+    <content type="html">&lt;p&gt;SightPress 0.6.0 is out. This release is about the people behind your website and the people who read it: their personal data, the blocks you build pages with, and the languages they use. Nothing on your pages changes until you choose to use the new features.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;whats-new&quot;&gt;What&#039;s new&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#whats-new&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: What&#039;s new&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;your-data-in-your-hands&quot;&gt;Your data, in your hands&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#your-data-in-your-hands&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Your data, in your hands&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Everyone with an account can now go to &lt;strong&gt;My account&lt;/strong&gt; and see, in plain language, what the website keeps about them. From there they can:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;download their data&lt;/strong&gt;, as a file with an accessible web page that opens without an internet connection, and the same data for computers;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;delete their account&lt;/strong&gt;. The account stops working at once and is erased after a waiting time, seven days unless your organisation changes it. Signing in during that time cancels the deletion.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Pages someone wrote stay on the website, signed by &amp;quot;Former user&amp;quot;. If an older backup is ever restored, one command deletes again every account that was deleted since.&lt;/p&gt;
+&lt;p&gt;Admins have the same tools for answering a request someone sends them by email or by post.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;personal-data-is-deleted-when-it-is-no-longer-needed&quot;&gt;Personal data is deleted when it is no longer needed&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#personal-data-is-deleted-when-it-is-no-longer-needed&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Personal data is deleted when it is no longer needed&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;SightPress now deletes old personal data by itself once a day: old audit log entries, accounts that were never confirmed, old invitations and codes, and the record of text messages sent. Under &lt;strong&gt;Site settings&lt;/strong&gt;, &lt;strong&gt;Privacy&lt;/strong&gt;, admins choose how long each kind is kept, within limits your organisation sets.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;a-privacy-policy-written-from-what-your-website-keeps&quot;&gt;A Privacy Policy written from what your website keeps&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#a-privacy-policy-written-from-what-your-website-keeps&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: A Privacy Policy written from what your website keeps&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;SightPress now writes a Privacy Policy from the features that are on, how long each kind of data is kept, and the companies that receive data, such as the text message provider. Turn analytics off, or change how long something is kept, and the dashboard says that the policy needs a review. SightPress never changes your published page by itself: it offers the new text, and you compare it and decide. There is also a record of processing, as a table and a spreadsheet.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;no-cookies-for-visitors-who-only-read&quot;&gt;No cookies for visitors who only read&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#no-cookies-for-visitors-who-only-read&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: No cookies for visitors who only read&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Visitors who only read your website get no cookie, including on pages with a contact form. Nothing loads from other companies unless the reader asks for it, as with videos and maps from other sites. Forms that ask for personal data now say what it is for, with a link to the Privacy Policy, and SightPress keeps a record of what people agreed to.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;thirteen-new-blocks&quot;&gt;Thirteen new blocks&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#thirteen-new-blocks&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Thirteen new blocks&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Table&lt;/strong&gt;, for data such as opening hours and prices, with a caption and headings that screen readers announce from cell to cell.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Questions and answers&lt;/strong&gt;, which search engines recognise as frequently asked questions, and &lt;strong&gt;Accordion&lt;/strong&gt;, for details few people need.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Code&lt;/strong&gt;, for code examples in up to ten languages, with tabs and a copy button that says when the code is copied.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hero&lt;/strong&gt;, a large opening for a page, which can be its title.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Quote&lt;/strong&gt;, &lt;strong&gt;List&lt;/strong&gt;, &lt;strong&gt;Callout&lt;/strong&gt;, &lt;strong&gt;Divider&lt;/strong&gt; and &lt;strong&gt;Space&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Buttons in a row&lt;/strong&gt;, with at most one main button, and &lt;strong&gt;Contact details&lt;/strong&gt; and &lt;strong&gt;Links to social networks&lt;/strong&gt;, which fill themselves in from the site settings.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Text can now also show &lt;strong&gt;details&lt;/strong&gt; such as your phone number or address. Write them once in the site settings, choose &lt;strong&gt;Insert detail&lt;/strong&gt; in the editor, and every page follows when they change.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;french-german-and-italian-and-your-own-region&quot;&gt;French, German and Italian, and your own region&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#french-german-and-italian-and-your-own-region&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: French, German and Italian, and your own region&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;The admin panel now speaks French, German and Italian as well as English, Portuguese and Spanish, and each person chooses their region: American or Australian English, Brazilian Portuguese, Mexican or Argentine Spanish, Canadian French, Swiss German, and more. Fluent speakers reviewed every language and region.&lt;/p&gt;
+&lt;p&gt;Dates, times and numbers follow the language: the page&#039;s language on your website, and each person&#039;s own language in the admin panel and in their emails. Prices always show their own currency, whatever the language.&lt;/p&gt;
+&lt;p&gt;A website in one language now shows nothing about languages: no language list on its pages and no translation screens. Add a second language and it all comes back, with any translations you had.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;sign-ins-shared-between-servers&quot;&gt;Sign-ins shared between servers&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#sign-ins-shared-between-servers&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Sign-ins shared between servers&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Sign-ins are now kept in each website&#039;s database, so a busy website can run on several web servers and people stay signed in whichever one answers. Redis is supported too. Everyone is signed out once when you update.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;what-it-isnt-yet&quot;&gt;What it isn&#039;t yet&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#what-it-isnt-yet&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: What it isn&#039;t yet&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;SightPress is still an early release for trying out and testing, and running it on a public server isn&#039;t covered yet. The privacy tools help you meet data protection law, but they aren&#039;t legal advice, and an independent review by someone with data protection experience is planned before version 1.0. Text messages and cloud storage have so far been tested with simulated providers.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;try-it&quot;&gt;Try it&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/#try-it&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Try it&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;The &lt;a href=&quot;https://docs.sightpress.org/&quot;&gt;SightPress documentation&lt;/a&gt; has new guides to downloading your data, deleting your account, answering a data request, choosing how long data is kept, reviewing your Privacy Policy, adding a table, questions and answers or a code example, inserting site details, choosing your language and region, and running a website in one language. The &lt;a href=&quot;https://github.com/sightpress/core/releases/tag/0.6.0&quot;&gt;0.6.0 release notes&lt;/a&gt; list every change.&lt;/p&gt;
+&lt;p&gt;If you speak French, German or Italian, or you look after a website&#039;s privacy, I&#039;d love to hear how this release works for you.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://sightpress.org/blog/why-accessibility-overlays-dont-work/</id>
     <title>What accessibility overlays are, and why they don&#039;t work</title>
