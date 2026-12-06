@@ -7,7 +7,7 @@
   <meta name="description" content="{{ page.description }}">
   <meta name="robots" content="{{ page.robots }}">
   <meta name="author" content="{{ site.author }}">
-{% if page.robots != 'noindex' %}
+{% if page.indexed %}
   <link rel="canonical" href="{{ page.url }}">
 {% endif %}
   <meta name="theme-color" content="#101430">
