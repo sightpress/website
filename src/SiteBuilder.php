@@ -15,6 +15,17 @@ use Twig\TwigFunction;
  */
 final class SiteBuilder
 {
+    /**
+     * Robots value for pages search engines should skip but whose links they should still follow.
+     */
+    private const string NOINDEX_FOLLOW = 'noindex, follow';
+
+    /**
+     * A section page needs at least this many articles to be indexed: with fewer, it only repeats an article's
+     * teaser and Google reports it as "Crawled - currently not indexed" or as a duplicate.
+     */
+    private const int MIN_INDEXED_SECTION_ARTICLES = 2;
+
     private readonly Environment $twig;
     private readonly string $url;
 
@@ -145,6 +156,7 @@ final class SiteBuilder
                 'description' => \sprintf('SightPress blog articles in the section “%s”.', $section),
                 'modified' => $this->newest($list),
                 'articles' => $list,
+                ...($this->isIndexedSection($list) ? [] : ['robots' => self::NOINDEX_FOLLOW]),
             ], fn (array $page): array => [$this->collection($page, $list, false)]));
         }
         foreach ($tags as $tag => $list) {
@@ -158,6 +170,8 @@ final class SiteBuilder
                 'description' => \sprintf('SightPress blog articles tagged “%s”.', $label),
                 'modified' => $this->newest($list),
                 'articles' => $list,
+                // Tag pages overlap each other and the sections, so only the articles they link to are indexed.
+                'robots' => self::NOINDEX_FOLLOW,
             ], fn (array $page): array => [$this->collection($page, $list, false)]));
         }
 
@@ -208,7 +222,8 @@ final class SiteBuilder
         ];
         $page['url'] = $this->absolute($page['path']);
         $page['fullTitle'] = $page['path'] === '/' ? $page['title'] : $page['title'] . ' | SightPress';
-        $nodes = $page['robots'] === 'noindex' ? [] : [
+        $page['indexed'] = !str_starts_with($page['robots'], 'noindex');
+        $nodes = !$page['indexed'] ? [] : [
             $this->organization(),
             $this->person(),
             $this->website(),
@@ -586,16 +601,23 @@ final class SiteBuilder
             ['loc' => '/accessibility/', 'lastmod' => $pages['accessibility']],
         ];
         foreach ($this->groupBySection($articles) as $section => $list) {
-            $entries[] = ['loc' => '/blog/section/' . Slug::of($section) . '/', 'lastmod' => $this->newest($list)];
-        }
-        foreach ($this->groupByTag($articles) as $tag => $list) {
-            $entries[] = ['loc' => '/blog/tag/' . $tag . '/', 'lastmod' => $this->newest($list)];
+            if ($this->isIndexedSection($list)) {
+                $entries[] = ['loc' => '/blog/section/' . Slug::of($section) . '/', 'lastmod' => $this->newest($list)];
+            }
         }
         foreach ($articles as $article) {
             $entries[] = ['loc' => $article->path(), 'lastmod' => $article->lastModified()];
         }
 
         return array_map(fn (array $e): array => ['loc' => $this->absolute($e['loc']), 'lastmod' => $e['lastmod']], $entries);
+    }
+
+    /**
+     * @param list<Article> $list
+     */
+    private function isIndexedSection(array $list): bool
+    {
+        return \count($list) >= self::MIN_INDEXED_SECTION_ARTICLES;
     }
 
     private function markdownAlternate(Article $article): string

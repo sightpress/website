@@ -95,6 +95,9 @@ Set `status: draft` and rebuild: the build deletes the page, its Markdown copy a
 - Home, About, Features, FAQ and the accessibility statement are templates in `src/templates/`.
 - The FAQ's structured data is read from the rendered `faq.twig`, so add or change a question there only: each
   question is an `h2` followed by one `<p>` answer inside `<ul class="faq">`.
+- Search engines index the pages, the articles and the blog sections with at least two articles. Tag pages, smaller
+  sections and the Markdown copies are `noindex` (links are still followed) and stay out of the sitemap, because
+  Google treats them as thin or duplicate pages.
 - Facts used on several pages (the latest release, what's in progress, contact addresses, the date each page last
   changed) live in `src/site.php`.
 - After every SightPress feature release: update `release`, `releases` and `next` in `src/site.php`, the *Available
@@ -102,7 +105,7 @@ Set `status: draft` and rebuild: the build deletes the page, its Markdown copy a
   matching guide), and the `pages` dates. `llms.txt`, the sitemap and the structured data follow from the build.
 
 Never edit the generated files in `public/` by hand: `composer check` fails if they differ from a fresh build. The
-hand-made files in `public/` (`assets/`, `brand/`, `en-gb/`, `favicon.ico`, `robots.txt`) are edited directly.
+hand-made files in `public/` (`assets/`, `brand/`, `favicon.ico`, `robots.txt`) are edited directly.
 
 ## Checks
 
