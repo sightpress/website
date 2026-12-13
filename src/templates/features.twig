@@ -37,6 +37,8 @@
               <li>Questions and answers that search engines recognise, and accordions for details few people need. <a href="{{ docs('how-to/add-questions-and-answers/') }}">Add questions and answers</a></li>
               <li>Code examples in up to ten languages, with tabs and a copy button that says when the code is copied. <a href="{{ docs('how-to/add-a-code-example/') }}">Add a code example</a></li>
               <li>Write details such as your phone number or address once in the site settings, insert them in any text, and every page follows when they change. <a href="{{ docs('how-to/insert-site-details/') }}">Insert site details</a></li>
+              <li>Write a whole page as one document in Markdown, HTML or text only, then save it back to blocks. Markers show where each block starts, and SightPress asks once before removing or replacing a block. <a href="{{ docs('how-to/edit-a-page-as-markdown/') }}">Edit a page as Markdown</a>, <a href="{{ docs('how-to/edit-a-page-as-html/') }}">Edit a page as HTML</a>, <a href="{{ docs('how-to/edit-a-page-as-text/') }}">Edit a page as text only</a></li>
+              <li>Admins choose which page editors people can use. <a href="{{ docs('how-to/turn-page-editors-on-or-off/') }}">Turn page editors on or off</a></li>
               <li>Give each block its own look: a background, a width and the space around it. Every theme’s colours are checked, so text stays readable on every background.</li>
               <li>Pages move from draft through review to published, and can be published or taken down at a set time. <a href="{{ docs('how-to/schedule-a-page/') }}">Schedule a page</a></li>
               <li>Compare any older version word by word, with changes written out as “removed” and “added”, and restore it without publishing it. <a href="{{ docs('how-to/restore-an-older-version/') }}">Restore an older version</a></li>
@@ -122,6 +124,10 @@
               <li>Add features with modules from other developers, turned on only for the websites that need them. A broken or removed module never takes a website down. <a href="{{ docs('how-to/add-a-module/') }}">Add a module</a></li>
               <li>Developers can start their own module from the module template, with checks and a tutorial. <a href="{{ docs('tutorials/create-a-module/') }}">Create a module</a></li>
               <li>A command line tool for tasks such as creating a website. <a href="{{ docs('how-to/try-the-command-line-tool/') }}">Try the command line tool</a></li>
+              <li>Fast pages with nothing to set up: each public page is kept ready after its first visit and made again the moment anything on it changes. Pictures are sent at the right size for each screen, and search stays quick with ten thousand pages. <a href="{{ docs('how-to/keep-your-site-fast/') }}">Keep your website fast</a></li>
+              <li>Clear the page cache yourself if you ever want to. <a href="{{ docs('how-to/clear-the-page-cache/') }}">Clear the page cache</a></li>
+              <li>Every area reviewed for security, with checks that run on every change. After a few wrong passwords or codes, people are asked to wait, on every server at once, and no error message or log contains a name, email address or phone number. <a href="{{ docs('how-to/keep-your-site-secure/') }}">Keep your website secure</a></li>
+              <li>Found a security problem? Tell us privately. <a href="{{ docs('how-to/report-a-security-problem/') }}">Report a security problem</a></li>
               <li>Sign-ins are kept in each website’s database, or in Redis, so a busy website can run on several web servers. <a href="{{ docs('how-to/choose-where-sign-ins-are-kept/') }}">Choose where sign-ins are kept</a></li>
               <li>Update to a newer version, keeping every website. <a href="{{ docs('how-to/update-sightpress/') }}">Update SightPress</a></li>
             </ul>
@@ -135,11 +141,11 @@
       <div class="wrap">
         <p class="eyebrow">In progress</p>
         <h2 id="progress-title">Being built now: {{ site.next.version }}</h2>
-        <p class="lede">The next release makes SightPress safer and faster, and gives you more ways to write.</p>
+        <p class="lede">The next release gets SightPress ready to run on a real server.</p>
         <ul class="plain-list">
-          <li>A security review of every area of the code, with checks that keep running, and no personal data in any error message or log.</li>
-          <li>Faster pages without any tuning: page caching that updates the moment content changes, quicker search, responsive images and performance budgets.</li>
-          <li>Optional editors for writing a whole page as one document, in HTML, Markdown or plain text, saved back to blocks.</li>
+          <li>Guides to running SightPress on a public server, on one server or several.</li>
+          <li>A tool that updates SightPress and checks everything is ready before it starts.</li>
+          <li>A guide or reference for every feature, command and setting.</li>
         </ul>
         <p>Plans for a release that isn’t out yet can still change.</p>
       </div>
@@ -149,12 +155,11 @@
       <div class="wrap">
         <p class="eyebrow">Planned</p>
         <h2 id="before-title">Before 1.0</h2>
-        <p class="lede">Version 1.0 is the first version for live websites. Before it, we make SightPress safe, private, fast and fully documented.</p>
+        <p class="lede">Version 1.0 is the first version for live websites. Before it, we make SightPress ready to run, fully documented and independently reviewed.</p>
         <div class="split">
           <ul class="plain-list">
-            <li><strong>Security:</strong> a full security review of the code, and checks that personal data never appears in error messages or logs.</li>
             <li><strong>Privacy:</strong> an independent review of the privacy tools by someone with data protection experience.</li>
-            <li><strong>Speed:</strong> page caching and performance budgets.</li>
+            <li><strong>Stable for developers:</strong> the code that modules and themes use is reviewed and frozen, so they keep working through every 1.x version.</li>
           </ul>
           <ul class="plain-list">
             <li><strong>Running it for real:</strong> guides for running SightPress on a public server, on one server or several, and an upgrade tool.</li>
