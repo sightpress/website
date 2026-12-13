@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sightpress.org/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/about/</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://sightpress.org/features/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/faq/</loc>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://sightpress.org/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/accessibility/</loc>
@@ -30,7 +30,11 @@
   </url>
   <url>
     <loc>https://sightpress.org/blog/section/releases/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/</loc>

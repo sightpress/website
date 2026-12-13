@@ -5,13 +5,63 @@
   <subtitle>Release notes, the story behind SightPress, and what we learn about accessible publishing.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://sightpress.org/blog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sightpress.org/blog/"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-13T00:00:00Z</updated>
   <author>
     <name>Pedro Ferreira</name>
     <uri>https://sightpress.org/about/#creator</uri>
   </author>
   <icon>https://sightpress.org/brand/favicons/icon-192.png</icon>
   <rights>© SightPress</rights>
+  <entry>
+    <id>https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/</id>
+    <title>SightPress 0.7.0: write pages your way, fast and checked for security</title>
+    <link rel="alternate" type="text/html" href="https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/"/>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>SightPress 0.7.0 lets you write a page in Markdown, HTML or plain text, makes every page fast without any setup, and comes after a full security review.</summary>
+    <category term="releases" label="Releases"/>
+    <category term="release-notes" label="Release notes"/>
+    <category term="project-progress" label="Project progress"/>
+    <category term="block-editor" label="Block editor"/>
+    <category term="publishing-workflow" label="Publishing workflow"/>
+    <category term="sign-in-and-security" label="Sign-in and security"/>
+    <category term="accessible-content" label="Accessible content"/>
+    <category term="screen-readers" label="Screen readers"/>
+    <content type="html">&lt;p&gt;SightPress 0.7.0 is out. This release changes three things. You can write a whole page as one document. Your website is fast without anyone having to tune it. And every part of SightPress has been checked for security, with checks that keep running. Your pages stay as they are when you update.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;whats-new&quot;&gt;What&#039;s new&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/#whats-new&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: What&#039;s new&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;write-a-whole-page-as-one-document&quot;&gt;Write a whole page as one document&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/#write-a-whole-page-as-one-document&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Write a whole page as one document&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Blocks are a good way to build a page, but moving from block to block isn&#039;t always the quickest way to write. With a screen reader, it can mean a lot of navigation. Now you can open any page as one piece of text, in one of three editors:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Markdown&lt;/strong&gt;, for people who already write that way;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;HTML&lt;/strong&gt;, for people who know it or who paste from another tool;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Text only&lt;/strong&gt;, plain text with no formatting at all, for a quick correction.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You see the whole page in one text box, headings, tables and all. Saving turns it back into blocks, so the block view, revisions and everything else work as before. Markers in the text show where each block starts, and screen readers read them aloud. If your change would remove or replace blocks, SightPress tells you what will happen and asks you to confirm once before it saves. You can also paste a document with no markers at all: it becomes new blocks.&lt;/p&gt;
+&lt;p&gt;Text only can&#039;t keep bold text or links, and SightPress warns you before you use it on a page that has them. Admins can turn each editor on or off under &lt;strong&gt;Site settings&lt;/strong&gt;.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;fast-pages-with-nothing-to-set-up&quot;&gt;Fast pages, with nothing to set up&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/#fast-pages-with-nothing-to-set-up&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Fast pages, with nothing to set up&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;SightPress now keeps each public page ready after its first visit, so the next visitors get it straight away. When you publish or change anything, from a page to the site name or a menu, the pages that show it are made again at once. You never need to clear a cache, though &lt;strong&gt;Site settings → Performance&lt;/strong&gt; lets you if you want to.&lt;/p&gt;
+&lt;p&gt;There&#039;s more:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;pictures are sent at the right size for each screen, and the ones further down a page load only when the reader gets near them;&lt;/li&gt;
+&lt;li&gt;search stays quick on a website with ten thousand pages;&lt;/li&gt;
+&lt;li&gt;the admin&#039;s &lt;strong&gt;Pages&lt;/strong&gt; list shows one level at a time, so it stays quick however big your website grows.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Every build of SightPress is now measured. If a change makes a page slower, or makes it ask the database too many questions, the build fails before the change can reach you.&lt;/p&gt;
+&lt;p&gt;Pages for signed-in people are never kept, and visitors who only read still get no cookie.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h3 id=&quot;checked-for-security-area-by-area&quot;&gt;Checked for security, area by area&lt;/h3&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/#checked-for-security-area-by-area&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Checked for security, area by area&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Before version 1.0, I reviewed every part of SightPress for security: sign-in and accounts, who can do what, content and uploads, themes and modules, the AI assistant, text messages, the privacy tools, and what the person who runs the server sees. Each area has a written review note. Two problems in 0.6.0 were fixed in the patch releases 0.6.1 and 0.6.2 before this release, and their security advisories are published:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;changing the phone number on an account didn&#039;t always ask for the extra check that other important changes ask for;&lt;/li&gt;
+&lt;li&gt;some unusual ways of writing an internet address could get past the check that keeps the AI assistant away from private networks.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;New security checks also run on every change from now on. They look for packages with known security problems, follow untrusted input through the code, fuzz the page editors and uploads with odd input, and try to guess passwords. After a few wrong passwords or codes, SightPress now asks the person to wait a few minutes, on every server at once. Error messages and logs no longer contain names, email addresses or phone numbers.&lt;/p&gt;
+&lt;p&gt;If you find a security problem, please &lt;a href=&quot;https://docs.sightpress.org/latest/how-to/report-a-security-problem/&quot;&gt;report it privately&lt;/a&gt;. That page says how.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;what-it-isnt-yet&quot;&gt;What it isn&#039;t yet&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/#what-it-isnt-yet&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: What it isn&#039;t yet&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;SightPress is still an early release for trying out and testing. The security review was done by me, with automated checks, and not by an outside company. Before version 1.0 there will be a guide to running SightPress on a public server. Until then, &lt;a href=&quot;https://docs.sightpress.org/latest/security/operators/&quot;&gt;What operators must do&lt;/a&gt; lists what whoever runs the server has to take care of. Text messages and cloud storage have so far been tested with simulated providers.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;try-it&quot;&gt;Try it&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/#try-it&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: Try it&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;The &lt;a href=&quot;https://docs.sightpress.org/&quot;&gt;SightPress documentation&lt;/a&gt; has new guides to editing a page as &lt;a href=&quot;https://docs.sightpress.org/latest/how-to/edit-a-page-as-markdown/&quot;&gt;Markdown&lt;/a&gt;, &lt;a href=&quot;https://docs.sightpress.org/latest/how-to/edit-a-page-as-html/&quot;&gt;HTML&lt;/a&gt; or &lt;a href=&quot;https://docs.sightpress.org/latest/how-to/edit-a-page-as-text/&quot;&gt;text only&lt;/a&gt;, turning page editors on or off, keeping your website fast and secure, and clearing the page cache. If you already run 0.6, &lt;a href=&quot;https://docs.sightpress.org/latest/how-to/update-sightpress/&quot;&gt;Update SightPress&lt;/a&gt; says what changes. The &lt;a href=&quot;https://github.com/sightpress/core/releases/tag/0.7.0&quot;&gt;0.7.0 release notes&lt;/a&gt; list every change.&lt;/p&gt;
+&lt;p&gt;If you write in Markdown or HTML with a screen reader, I&#039;d love to hear how the new editors work for you.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://sightpress.org/blog/sightpress-0-6-0-privacy-blocks-languages/</id>
     <title>SightPress 0.6.0: privacy, new blocks and six languages</title>
