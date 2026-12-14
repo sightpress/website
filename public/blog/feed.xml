@@ -5,13 +5,32 @@
   <subtitle>Release notes, the story behind SightPress, and what we learn about accessible publishing.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://sightpress.org/blog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sightpress.org/blog/"/>
-  <updated>2026-12-13T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author>
     <name>Pedro Ferreira</name>
     <uri>https://sightpress.org/about/#creator</uri>
   </author>
   <icon>https://sightpress.org/brand/favicons/icon-192.png</icon>
   <rights>© SightPress</rights>
+  <entry>
+    <id>https://sightpress.org/blog/sightpress-0-7-1-performance-for-upgraded-sites/</id>
+    <title>SightPress 0.7.1: admins of updated websites can open Performance</title>
+    <link rel="alternate" type="text/html" href="https://sightpress.org/blog/sightpress-0-7-1-performance-for-upgraded-sites/"/>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>SightPress 0.7.1 fixes one problem: on websites made before 0.7.0, admins couldn&#039;t open the new Performance settings.</summary>
+    <category term="releases" label="Releases"/>
+    <category term="release-notes" label="Release notes"/>
+    <category term="admin-panel" label="Admin panel"/>
+    <content type="html">&lt;p&gt;SightPress 0.7.1 fixes one problem from 0.7.0. If your website was made with an older version and you updated it to 0.7.0, its admins couldn&#039;t open &lt;strong&gt;Site settings → Performance&lt;/strong&gt;. They got a &amp;quot;not allowed&amp;quot; page, and the link wasn&#039;t in the menu. Websites made with 0.7.0 weren&#039;t affected.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;what-went-wrong&quot;&gt;What went wrong&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-1-performance-for-upgraded-sites/#what-went-wrong&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: What went wrong&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;0.7.0 added a new permission for the Performance settings. New websites gave it to the admin role straight away. Websites that already existed only got new permissions when a module was turned on, so their admins never got this one.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;what-changed&quot;&gt;What changed&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-1-performance-for-upgraded-sites/#what-changed&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: What changed&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;The command that updates each website&#039;s database after an update, &lt;code&gt;site:migrate&lt;/code&gt;, now also gives each website the permissions a new version adds. It does this even when there are no tables to update, and it says which permissions it added. If an admin took a permission away from a role, it stays away. Running the command again changes nothing.&lt;/p&gt;
+&lt;p&gt;This also covers future versions: when a release adds a permission, updated websites get it too.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;how-to-update&quot;&gt;How to update&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-1-performance-for-upgraded-sites/#how-to-update&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: How to update&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Update to 0.7.1 the usual way, then run &lt;code&gt;bin/sightpress site:migrate --all&lt;/code&gt; again, even if you already ran it for 0.7.0. &lt;a href=&quot;https://docs.sightpress.org/latest/how-to/update-sightpress/#071&quot;&gt;Update SightPress&lt;/a&gt; has the steps, and the &lt;a href=&quot;https://github.com/sightpress/core/releases/tag/0.7.1&quot;&gt;0.7.1 release notes&lt;/a&gt; list the change.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://sightpress.org/blog/sightpress-0-7-0-page-editors-speed-security/</id>
     <title>SightPress 0.7.0: write pages your way, fast and checked for security</title>

@@ -39,9 +39,9 @@ return [
 
     // The latest test release. Every claim on the Features page is checked against this version.
     'release' => [
-        'version' => '0.7.0',
-        'date' => '2026-12-12',
-        'notes' => 'https://github.com/sightpress/core/releases/tag/0.7.0',
+        'version' => '0.7.1',
+        'date' => '2026-12-14',
+        'notes' => 'https://github.com/sightpress/core/releases/tag/0.7.1',
     ],
     // Every release so far, newest first, with one line each (shown on the home page).
     'releases' => [
@@ -60,9 +60,9 @@ return [
 
     // Last content change of each hand-written page, for the sitemap and structured data.
     'pages' => [
-        'home' => '2026-12-13',
+        'home' => '2026-12-14',
         'about' => '2026-11-24',
-        'features' => '2026-12-13',
+        'features' => '2026-12-14',
         'faq' => '2026-11-26',
         'accessibility' => '2026-11-24',
     ],
