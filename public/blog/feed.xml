@@ -5,13 +5,35 @@
   <subtitle>Release notes, the story behind SightPress, and what we learn about accessible publishing.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://sightpress.org/blog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://sightpress.org/blog/"/>
-  <updated>2026-12-14T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author>
     <name>Pedro Ferreira</name>
     <uri>https://sightpress.org/about/#creator</uri>
   </author>
   <icon>https://sightpress.org/brand/favicons/icon-192.png</icon>
   <rights>© SightPress</rights>
+  <entry>
+    <id>https://sightpress.org/blog/sightpress-0-7-2-security-hardening/</id>
+    <title>SightPress 0.7.2: safer defaults from our own security review</title>
+    <link rel="alternate" type="text/html" href="https://sightpress.org/blog/sightpress-0-7-2-security-hardening/"/>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>SightPress 0.7.2 makes a few safer choices found in our own security review. There is nothing to do besides updating.</summary>
+    <category term="releases" label="Releases"/>
+    <category term="release-notes" label="Release notes"/>
+    <category term="sign-in-and-security" label="Sign-in and security"/>
+    <category term="themes" label="Themes"/>
+    <content type="html">&lt;p&gt;Before 0.7.0 we went through SightPress looking for security problems. Most of what we found went into 0.7.0. SightPress 0.7.2 (with the skeleton at 0.7.1) brings the rest: small changes that close doors nobody could open yet, so they stay closed later.&lt;/p&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;what-changed&quot;&gt;What changed&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-2-security-hardening/#what-changed&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: What changed&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;system:check&lt;/code&gt; warns you about risky settings.&lt;/strong&gt; If debug mode is on in production, or the website&#039;s secret key is easy to guess (for example one character repeated), you get a warning. It doesn&#039;t stop the check, and it never prints the secret.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Themes publish only the files SightPress serves.&lt;/strong&gt; That&#039;s CSS, JavaScript, SVG, PNG, JPEG, WebP, icons and WOFF2 fonts, and never hidden files. The web server that comes with SightPress sends them with the same safety headers as the rest of the website.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No fixed keys.&lt;/strong&gt; Rate limits and the hashes that keep phone numbers private refuse to work without a key, instead of falling back to a fixed one.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The AI assistant knows this release.&lt;/strong&gt; Its help answers point to the current documentation.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&quot;heading-wrap&quot;&gt;&lt;h2 id=&quot;how-to-update&quot;&gt;How to update&lt;/h2&gt;&lt;a class=&quot;heading-anchor&quot; href=&quot;https://sightpress.org/blog/sightpress-0-7-2-security-hardening/#how-to-update&quot;&gt;&lt;span aria-hidden=&quot;true&quot;&gt;#&lt;/span&gt;&lt;span class=&quot;visually-hidden&quot;&gt;Link to this section: How to update&lt;/span&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;Update the usual way; there&#039;s nothing else to run. If &lt;code&gt;system:check&lt;/code&gt; shows a warning, turn debug mode off or make a new random secret. If one of your themes uses another file type, such as GIF or TTF, convert it. &lt;a href=&quot;https://docs.sightpress.org/latest/how-to/update-sightpress/#072&quot;&gt;Update SightPress&lt;/a&gt; has the details, and the &lt;a href=&quot;https://github.com/sightpress/core/releases/tag/0.7.2&quot;&gt;0.7.2 release notes&lt;/a&gt; list every change.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://sightpress.org/blog/sightpress-0-7-1-performance-for-upgraded-sites/</id>
     <title>SightPress 0.7.1: admins of updated websites can open Performance</title>
