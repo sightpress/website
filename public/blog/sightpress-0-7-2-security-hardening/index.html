@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en-GB" dir="ltr" data-color-scheme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SightPress 0.7.2: safer defaults from our own security review | SightPress</title>
+  <meta name="description" content="SightPress 0.7.2 makes a few safer choices found in our own security review. There is nothing to do besides updating.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="Pedro Ferreira">
+  <link rel="canonical" href="https://sightpress.org/blog/sightpress-0-7-2-security-hardening/">
+  <meta name="theme-color" content="#101430">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SightPress">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="SightPress 0.7.2: safer defaults from our own security review">
+  <meta property="og:description" content="SightPress 0.7.2 makes a few safer choices found in our own security review. There is nothing to do besides updating.">
+  <meta property="og:url" content="https://sightpress.org/blog/sightpress-0-7-2-security-hardening/">
+  <meta property="og:image" content="https://sightpress.org/assets/articles/sightpress-0-7-2-security-hardening.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SightPress logo. SightPress 0.7.2 is out! Safer defaults from our own security review.">
+  <meta property="article:published_time" content="2026-12-15">
+  <meta property="article:modified_time" content="2026-12-15">
+  <meta property="article:author" content="https://sightpress.org/about/#creator">
+  <meta property="article:section" content="Releases">
+  <meta property="article:tag" content="Release notes">
+  <meta property="article:tag" content="Sign-in and security">
+  <meta property="article:tag" content="Themes">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SightPress 0.7.2: safer defaults from our own security review">
+  <meta name="twitter:description" content="SightPress 0.7.2 makes a few safer choices found in our own security review. There is nothing to do besides updating.">
+  <meta name="twitter:image" content="https://sightpress.org/assets/articles/sightpress-0-7-2-security-hardening.png">
+  <meta name="twitter:image:alt" content="SightPress logo. SightPress 0.7.2 is out! Safer defaults from our own security review.">
+  <link rel="preload" href="/brand/fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/brand/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/brand/fonts/fonts.css">
+  <link rel="stylesheet" href="/brand/tokens/tokens.css">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/theme.js"></script>
+  <link rel="icon" href="/brand/favicons/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/brand/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/brand/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="/brand/favicons/site.webmanifest">
+  <link rel="alternate" type="application/atom+xml" href="/blog/feed.xml" title="SightPress blog">
+  <link rel="alternate" type="text/markdown" href="/blog/sightpress-0-7-2-security-hardening/index.md" title="This article in Markdown">
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://sightpress.org/#organization",
+            "name": "SightPress",
+            "url": "https://sightpress.org/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://sightpress.org/brand/favicons/icon-512.png",
+                "width": 512,
+                "height": 512
+            },
+            "email": "team@sightpress.org",
+            "slogan": "Beyond sight.",
+            "sameAs": [
+                "https://github.com/sightpress"
+            ],
+            "founder": {
+                "@id": "https://sightpress.org/#pedro-ferreira"
+            }
+        },
+        {
+            "@type": "Person",
+            "@id": "https://sightpress.org/#pedro-ferreira",
+            "name": "Pedro Ferreira",
+            "jobTitle": "Founder and lead developer of SightPress",
+            "image": "https://sightpress.org/assets/pedro.jpg",
+            "worksFor": {
+                "@id": "https://sightpress.org/#organization"
+            },
+            "url": "https://sightpress.org/about/#creator",
+            "birthPlace": {
+                "@type": "Place",
+                "name": "Lisbon, Portugal"
+            },
+            "knowsAbout": [
+                "PHP",
+                "Web development",
+                "Open source",
+                "Web accessibility",
+                "Screen readers"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://sightpress.org/#website",
+            "name": "SightPress",
+            "url": "https://sightpress.org/",
+            "description": "An accessible, open-source CMS for everyone, designed with blind and low-vision creators and audiences in mind.",
+            "publisher": {
+                "@id": "https://sightpress.org/#organization"
+            },
+            "inLanguage": "en-GB"
+        },
+        {
+            "@type": "BlogPosting",
+            "@id": "https://sightpress.org/blog/sightpress-0-7-2-security-hardening/#article",
+            "mainEntityOfPage": "https://sightpress.org/blog/sightpress-0-7-2-security-hardening/",
+            "url": "https://sightpress.org/blog/sightpress-0-7-2-security-hardening/",
+            "headline": "SightPress 0.7.2: safer defaults from our own security review",
+            "description": "SightPress 0.7.2 makes a few safer choices found in our own security review. There is nothing to do besides updating.",
+            "datePublished": "2026-12-15",
+            "dateModified": "2026-12-15",
+            "author": {
+                "@id": "https://sightpress.org/#pedro-ferreira"
+            },
+            "publisher": {
+                "@id": "https://sightpress.org/#organization"
+            },
+            "isPartOf": {
+                "@id": "https://sightpress.org/blog/#webpage"
+            },
+            "inLanguage": "en-GB",
+            "articleSection": "Releases",
+            "keywords": [
+                "Release notes",
+                "Sign-in and security",
+                "Themes"
+            ],
+            "wordCount": 250,
+            "image": {
+                "@type": "ImageObject",
+                "url": "https://sightpress.org/assets/articles/sightpress-0-7-2-security-hardening.png",
+                "width": 1200,
+                "height": 630
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://sightpress.org/blog/sightpress-0-7-2-security-hardening/#breadcrumbs",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://sightpress.org/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "https://sightpress.org/blog/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Releases",
+                    "item": "https://sightpress.org/blog/section/releases/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "SightPress 0.7.2: safer defaults from our own security review",
+                    "item": "https://sightpress.org/blog/sightpress-0-7-2-security-hardening/"
+                }
+            ]
+        }
+    ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="/">
+        <img class="logo-light" src="/brand/logo/sightpress-logo.svg" width="168" height="35" alt="SightPress home">
+        <img class="logo-dark" src="/brand/logo/sightpress-logo-dark.svg" width="168" height="35" alt="SightPress home">
+      </a>
+      <div class="header-tools">
+        <button type="button" class="theme-toggle" id="theme-toggle" hidden data-label-light="Switch to light theme" data-label-dark="Switch to dark theme">Switch to light theme</button>
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/features/">Features</a></li>
+            <li><a href="/blog/" aria-current="true">Blog</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="prelaunch">
+      <p class="wrap"><svg class="icon" aria-hidden="true" focusable="false"><use href="/brand/icons/sprite.svg#sp-icon-info"/></svg><span><strong>SightPress is in early development.</strong> Test releases are available for developers; it is not ready for live sites yet. <a href="/features/#try">How to try a test release</a></span></p>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article" aria-labelledby="article-title">
+      <header class="article-header">
+        <div class="wrap">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="/">Home</a></li>
+              <li><a href="/blog/">Blog</a></li>
+              <li><a href="/blog/section/releases/">Releases</a></li>
+            </ol>
+          </nav>
+          <h1 id="article-title">SightPress 0.7.2: safer defaults from our own security review</h1>
+          <p class="article-byline">By <a href="/about/#creator">Pedro Ferreira</a></p>
+          <dl class="article-facts">
+            <div><dt>Published</dt><dd><time datetime="2026-12-15">15 December 2026</time></dd></div>
+            <div><dt>Reading time</dt><dd>1 minute</dd></div>
+            <div><dt>Section</dt><dd><a href="/blog/section/releases/">Releases</a></dd></div>
+          </dl>
+          <h2 class="visually-hidden" id="tags-title">Topics</h2>
+          <ul class="tag-list">
+            <li><a href="/blog/tag/release-notes/">Release notes</a></li>
+            <li><a href="/blog/tag/sign-in-and-security/">Sign-in and security</a></li>
+            <li><a href="/blog/tag/themes/">Themes</a></li>
+          </ul>
+        </div>
+      </header>
+
+      <div class="wrap">
+        <div class="prose">
+<p>Before 0.7.0 we went through SightPress looking for security problems. Most of what we found went into 0.7.0. SightPress 0.7.2 (with the skeleton at 0.7.1) brings the rest: small changes that close doors nobody could open yet, so they stay closed later.</p>
+<div class="heading-wrap"><h2 id="what-changed">What changed</h2><a class="heading-anchor" href="#what-changed"><span aria-hidden="true">#</span><span class="visually-hidden">Link to this section: What changed</span></a></div>
+<ul>
+<li><strong><code>system:check</code> warns you about risky settings.</strong> If debug mode is on in production, or the website's secret key is easy to guess (for example one character repeated), you get a warning. It doesn't stop the check, and it never prints the secret.</li>
+<li><strong>Themes publish only the files SightPress serves.</strong> That's CSS, JavaScript, SVG, PNG, JPEG, WebP, icons and WOFF2 fonts, and never hidden files. The web server that comes with SightPress sends them with the same safety headers as the rest of the website.</li>
+<li><strong>No fixed keys.</strong> Rate limits and the hashes that keep phone numbers private refuse to work without a key, instead of falling back to a fixed one.</li>
+<li><strong>The AI assistant knows this release.</strong> Its help answers point to the current documentation.</li>
+</ul>
+<div class="heading-wrap"><h2 id="how-to-update">How to update</h2><a class="heading-anchor" href="#how-to-update"><span aria-hidden="true">#</span><span class="visually-hidden">Link to this section: How to update</span></a></div>
+<p>Update the usual way; there's nothing else to run. If <code>system:check</code> shows a warning, turn debug mode off or make a new random secret. If one of your themes uses another file type, such as GIF or TTF, convert it. <a href="https://docs.sightpress.org/latest/how-to/update-sightpress/#072">Update SightPress</a> has the details, and the <a href="https://github.com/sightpress/core/releases/tag/0.7.2">0.7.2 release notes</a> list every change.</p>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section-alt" aria-labelledby="share-title">
+      <div class="wrap">
+        <h2 id="share-title">Share this article</h2>
+        <ul class="share-list">
+  <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsightpress.org%2Fblog%2Fsightpress-0-7-2-security-hardening%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-facebook"/></svg><span>Share on Facebook</span></a></li>
+  <li><a href="https://x.com/intent/post?text=SightPress%200.7.2%3A%20safer%20defaults%20from%20our%20own%20security%20review&amp;url=https%3A%2F%2Fsightpress.org%2Fblog%2Fsightpress-0-7-2-security-hardening%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-x"/></svg><span>Share on X</span></a></li>
+  <li><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsightpress.org%2Fblog%2Fsightpress-0-7-2-security-hardening%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-linkedin"/></svg><span>Share on LinkedIn</span></a></li>
+  <li><a href="https://bsky.app/intent/compose?text=SightPress%200.7.2%3A%20safer%20defaults%20from%20our%20own%20security%20review%20https%3A%2F%2Fsightpress.org%2Fblog%2Fsightpress-0-7-2-security-hardening%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-bluesky"/></svg><span>Share on Bluesky</span></a></li>
+  <li><a href="https://www.threads.com/intent/post?text=SightPress%200.7.2%3A%20safer%20defaults%20from%20our%20own%20security%20review%20https%3A%2F%2Fsightpress.org%2Fblog%2Fsightpress-0-7-2-security-hardening%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-threads"/></svg><span>Share on Threads</span></a></li>
+  <li><a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsightpress.org%2Fblog%2Fsightpress-0-7-2-security-hardening%2F&amp;title=SightPress%200.7.2%3A%20safer%20defaults%20from%20our%20own%20security%20review" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-reddit"/></svg><span>Share on Reddit</span></a></li>
+  <li><a href="https://wa.me/?text=SightPress%200.7.2%3A%20safer%20defaults%20from%20our%20own%20security%20review%20https%3A%2F%2Fsightpress.org%2Fblog%2Fsightpress-0-7-2-security-hardening%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-whatsapp"/></svg><span>Share on WhatsApp</span></a></li>
+  <li><a href="https://t.me/share/url?url=https%3A%2F%2Fsightpress.org%2Fblog%2Fsightpress-0-7-2-security-hardening%2F&amp;text=SightPress%200.7.2%3A%20safer%20defaults%20from%20our%20own%20security%20review" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/share-icons.svg#share-telegram"/></svg><span>Share on Telegram</span></a></li>
+  <li><a href="mailto:?subject=SightPress%200.7.2%3A%20safer%20defaults%20from%20our%20own%20security%20review&amp;body=SightPress%200.7.2%3A%20safer%20defaults%20from%20our%20own%20security%20review%0A%0Ahttps%3A%2F%2Fsightpress.org%2Fblog%2Fsightpress-0-7-2-security-hardening%2F" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="/brand/icons/sprite.svg#sp-icon-mail"/></svg><span>Share by email</span></a></li>
+</ul>
+<p>Each link opens that network’s own sharing page with a short message ready for you to edit. This page loads nothing from these networks until you choose one. Anywhere else, share our address: <strong class="share-address">https://sightpress.org/blog/sightpress-0-7-2-security-hardening/</strong>.</p>
+        <p>This article is also available <a href="/blog/sightpress-0-7-2-security-hardening/index.md">as Markdown</a>.</p>
+      </div>
+    </section>
+
+    <nav class="section pager" aria-label="More articles">
+      <div class="wrap split">
+        <p><span class="pager-label">Previous article</span> <a href="/blog/sightpress-0-7-1-performance-for-upgraded-sites/">SightPress 0.7.1: admins of updated websites can open Performance</a></p>
+      </div>
+    </nav>
+
+    <section class="section section-alt" aria-labelledby="related-title">
+      <div class="wrap">
+        <h2 id="related-title">Related articles</h2>
+        <ul class="article-list">
+          <li class="article-item">
+  <h3 class="article-item-title"><a href="/blog/sightpress-0-7-0-page-editors-speed-security/">SightPress 0.7.0: write pages your way, fast and checked for security</a></h3>
+  <p class="article-meta"><time datetime="2026-12-13">13 December 2026</time> · <a href="/blog/section/releases/">Releases</a> · 4 min read</p>
+  <p>SightPress 0.7.0 lets you write a page in Markdown, HTML or plain text, makes every page fast without any setup, and comes after a full security review.</p>
+</li>
+
+          <li class="article-item">
+  <h3 class="article-item-title"><a href="/blog/sightpress-0-5-0-modules-roles-text-messages/">SightPress 0.5.0: modules, your own roles and text messages</a></h3>
+  <p class="article-meta"><time datetime="2026-11-27">27 November 2026</time> · <a href="/blog/section/releases/">Releases</a> · 4 min read</p>
+  <p>SightPress 0.5.0 adds modules from other developers, custom roles, organisation-only sign-up, optional text messages and two-step confirmation.</p>
+</li>
+
+          <li class="article-item">
+  <h3 class="article-item-title"><a href="/blog/sightpress-0-4-0-themes-and-media/">SightPress 0.4.0: themes you can choose and media without limits</a></h3>
+  <p class="article-meta"><time datetime="2026-11-24">24 November 2026</time> · <a href="/blog/section/releases/">Releases</a> · 4 min read</p>
+  <p>SightPress 0.4.0 lets you choose a theme for each site and change its colours, and handles large files, captions, transcripts and cloud storage.</p>
+</li>
+
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="contact-box">
+          <h2 id="cta-title">Follow SightPress</h2>
+          <p>SightPress is in early development. Hear when it’s ready for live websites, or see what works today.</p>
+          <div class="actions">
+            <a class="button" href="mailto:team@sightpress.org?subject=Keep%20me%20updated%20about%20SightPress"><svg class="icon" aria-hidden="true" focusable="false"><use href="/brand/icons/sprite.svg#sp-icon-mail"/></svg> Email us to stay informed</a>
+            <a class="button button-secondary" href="/features/">See the features</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-motto"><strong>SightPress</strong>. Beyond sight<span class="dot">.</span></p>
+        <p>A powerful CMS for everyone, designed with blind and low-vision creators and audiences in mind. Open source under GPL-3.0-or-later.</p>
+        <p>Latest test release: <a href="https://github.com/sightpress/core/releases/tag/0.7.2">0.7.2, 15 December 2026</a>.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/features/">Features</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/blog/feed.xml">Blog feed (Atom)</a></li>
+          <li><a href="/faq/">Frequently asked questions</a></li>
+          <li><a href="https://docs.sightpress.org/">Documentation</a></li>
+          <li><a href="https://github.com/sightpress">SightPress on GitHub</a></li>
+          <li><a href="https://github.com/sightpress/.github/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/accessibility/">Accessibility statement</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-heading">About this site</h2>
+        <p>We aim to meet WCAG 2.2 AA. This site works without JavaScript, and it has no cookies, trackers or third-party scripts. If something is hard to use, please <a href="mailto:team@sightpress.org?subject=Website%20accessibility%20feedback">tell us about it by email</a>.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
